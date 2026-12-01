@@ -1,0 +1,67 @@
+.achievements {
+  padding: clamp(5rem, 12vw, 11rem) clamp(2rem, 7vw, 7rem);
+  border-top: 1px solid var(--border);
+}
+
+.achievements__eyebrow {
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.achievements__title {
+  max-width: 16ch;
+  margin-top: 1.25rem;
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.achievements__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.achievement-card {
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.achievement-card__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.achievement-card__title {
+  margin-top: 1.5rem;
+  color: var(--text-h);
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.achievement-card__organization {
+  margin-top: 0.75rem;
+  color: var(--text-h);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.achievement-card__description {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.achievement-card,
+.certification-card {
+  border-radius: var(--radius-card);
+}

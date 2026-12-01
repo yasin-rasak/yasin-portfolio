@@ -1,0 +1,57 @@
+.certifications {
+  padding: clamp(5rem, 12vw, 11rem) clamp(2rem, 7vw, 7rem);
+  border-top: 1px solid var(--border);
+}
+
+.certifications__eyebrow {
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.certifications__title {
+  max-width: 16ch;
+  margin-top: 1.25rem;
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.certifications__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.certification-card {
+  padding: clamp(1.4rem, 3vw, 2rem);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.certification-card__date {
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.certification-card__name {
+  margin-top: 1.25rem;
+  color: var(--text-h);
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+
+.certification-card__issuer,
+.certification-card__grade {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.certification-card__grade {
+  color: var(--text-h);
+}

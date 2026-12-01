@@ -1,0 +1,133 @@
+:root {
+  color-scheme: dark;
+
+  --text: #a5ab9e;
+  --text-h: #f5f7f1;
+  --bg: #0b0d0a;
+  --border: #2a3024;
+  --code-bg: #161a14;
+  --accent: #c7ff3d;
+  --accent-bg: rgba(199, 255, 61, 0.12);
+  --accent-border: rgba(199, 255, 61, 0.55);
+  --social-bg: rgba(255, 255, 255, 0.05);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  --sans: "Segoe UI", Arial, sans-serif;
+  --heading: "Segoe UI", Arial, sans-serif;
+  --mono: Consolas, monospace;
+
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --radius-pill: 999px;
+
+  font-family: var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-family: var(--heading);
+}
+
+p {
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+code {
+  font-family: var(--mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+html.lenis-stopped {
+  overflow: clip;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-family: var(--heading);
+}
+
+p {
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+code {
+  font-family: var(--mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+}

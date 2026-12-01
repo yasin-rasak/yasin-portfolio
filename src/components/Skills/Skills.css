@@ -1,0 +1,91 @@
+.skills {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem clamp(2rem, 8vw, 8rem);
+  padding: clamp(5rem, 12vw, 11rem) clamp(2rem, 7vw, 7rem);
+  border-top: 1px solid var(--border);
+}
+
+.skills__heading {
+  grid-column: 1 / -1;
+}
+
+.skills__eyebrow {
+  color: var(--accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.skills__title {
+  margin-top: 1.25rem;
+  font-size: clamp(2.5rem, 6vw, 5.5rem);
+  letter-spacing: -0.06em;
+}
+
+.skills__intro {
+  max-width: 38rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+.skills__group {
+  padding-top: 1rem;
+  
+}
+
+.skills__group h3 {
+  color: var(--text-h);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.skills__group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills__group li {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.skills__learning {
+  grid-column: 1 / -1;
+  padding: 1.5rem;
+  border-left: 2px solid var(--accent);
+  background: rgba(199, 255, 61, 0.05);
+}
+
+.skills__learning-name {
+  margin-top: 0.75rem;
+  color: var(--text-h);
+  font-size: 1.25rem;
+}
+
+.skills__learning {
+  border-radius: var(--radius-card);
+}
+
+.skills__group li {
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 640px) {
+  .skills {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 5rem 1.5rem;
+  }
+
+  .skills__heading,
+  .skills__learning {
+    grid-column: auto;
+  }
+}

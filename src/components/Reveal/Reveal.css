@@ -1,0 +1,50 @@
+.section-focus > section {
+  position: relative;
+  isolation: isolate;
+}
+
+.section-focus > section::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 62% 48% at 16% 28%,
+    rgba(199, 255, 61, 0.045),
+    transparent 72%
+  );
+  opacity: 0;
+  transition: opacity 900ms ease;
+}
+
+.section-focus > section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.section-focus > section [class*="__eyebrow"] {
+  transition:
+    color 500ms ease,
+    letter-spacing 500ms ease;
+}
+
+.section-focus:not(.is-active) > section [class*="__eyebrow"] {
+  color: rgba(165, 171, 158, 0.72);
+}
+
+.section-focus.is-active > section::before {
+  opacity: 1;
+}
+
+.section-focus.is-active > section [class*="__eyebrow"] {
+  color: var(--accent);
+  letter-spacing: 0.19em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-focus > section::before,
+  .section-focus > section [class*="__eyebrow"] {
+    transition: none;
+  }
+}
